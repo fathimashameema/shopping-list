@@ -15,9 +15,9 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData.dark().copyWith(
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color.fromARGB(255, 128, 79, 207),
+          seedColor: Colors.blueAccent,
           brightness: Brightness.dark,
-          surface: Color.fromARGB(255, 38, 13, 82),
+          surface: const Color.fromARGB(255, 22, 101, 237),
         ),
         scaffoldBackgroundColor: const Color.fromARGB(255, 20, 20, 20),
       ),

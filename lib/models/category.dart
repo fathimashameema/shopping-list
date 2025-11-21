@@ -16,6 +16,7 @@ enum Categories {
 class Category {
   final String categories;
   final Color color;
+  final IconData icon;
 
-  const Category(this.categories, [this.color = Colors.blue]);
+  const Category(this.categories, this.icon, [this.color = Colors.blue]);
 }
