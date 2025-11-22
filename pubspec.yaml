@@ -36,6 +36,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   flaticon: ^0.0.1
   font_awesome_flutter: ^10.9.1
+  http: ^1.6.0
 
 dev_dependencies:
   flutter_test:
